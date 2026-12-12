@@ -1,0 +1,39 @@
+# Binaries and Build Artifacts
+*.exe
+*.dll
+*.a
+*.o
+*.obj
+*.pdb
+*.log
+obj/
+release/
+debug/
+build/
+dist/
+*.zip
+*.tar.gz
+
+# Qt and LevelDB build outputs
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+Makefile.Release
+Makefile.Debug
+object_script.*
+
+# Local Data
+wallet.dat
+blocks/
+chainstate/
+testnet3/
+regtest/
+debug.log
+
+# IDE settings
+.vscode/
+.idea/
+Makefile
+.qmake.stash
+Makefile.Release
+Makefile.Debug
